@@ -18,14 +18,22 @@ Violating this obligation can result in fines up to €20 million or 4% of globa
 GDPR Articles Addressed
 ArticleRequirementHow This Project Addresses ItArt. 5(1)(c)Data minimisationMasks fields not needed in non-prodArt. 25Data protection by designMasking applied at DB layerArt. 30Records of processingFull audit log of every masking actionArt. 32Security of processingIrreversible maskingArt. 83PenaltiesFramework prevents accidental PII exposure
 
-Project Structure
+## Project Structure
+
 gdpr-hr-masking-mysql/
+
 ├── README.md
+
 └── sql/
+
     ├── 01_schema.sql              -- HR table + audit log table
+    
     ├── 02_sample_data.sql         -- 20 realistic Belgian employee records
+    
     ├── 03_functions_masking.sql   -- Individual masking functions
+    
     ├── 04_procedures_masking.sql  -- mask_employee, mask_all, get_summary
+    
     └── 05_test_masking.sql        -- Verification and test queries
 
 Execution Order
